@@ -1,0 +1,20 @@
+\begin{table}[!t]
+\centering
+\caption{Matched closed-loop ablation over 100 paired Monte-Carlo trials in Scenario~III and Scenario~IV (seed \texttt{202609}).}
+\label{tab:ablation_metrics}
+\renewcommand{\arraystretch}{1.14}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Variant} & \textbf{S3 ATE (m)} & \textbf{RPE} & \textbf{Rot. ($^\circ$)} & \textbf{S4 ATE (m)} & \textbf{$c_k=0$ Det.} \\
+\midrule
+\textbf{Full EndoSpatial-DHR} & $\mathbf{0.097\pm0.062}$ & $\mathbf{0.042}$ & $\mathbf{0.527}$ & $\mathbf{0.232}$ & $\mathbf{100.0\%}$ \\
+Without reliable-peer eligibility & $0.096\pm0.062$ & $0.042$ & $0.521$ & $1.022$ & $0.0\%$ \\
+Without observability modulation & $0.110\pm0.014$ & $0.041$ & $0.497$ & $0.177$ & $81.1\%$ \\
+Without rotational residual & $0.076\pm0.004$ & $0.042$ & $0.513$ & $0.247$ & $100.0\%$ \\
+Without state cleansing (matched) & $0.266\pm0.177$ & $0.041$ & $1.057$ & $0.233$ & $100.0\%$ \\
+Homogeneous AI pool & $0.813\pm0.008$ & $0.052$ & $4.460$ & $1.137$ & $0.0\%$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
